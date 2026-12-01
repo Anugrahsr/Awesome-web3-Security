@@ -27,7 +27,7 @@ Open the mindmap in [Xmind](https://www.xmind.net/m/2zbPP7/)
 Open the [MindMap](https://coggle.it/diagram/YqLzaiSABzXD4UnZ/t/smart-contract-auditor)
 ![](/image/Smart_Contract_Auditor.png)
 
-- [Smart Contract Auditor Roadmap](https://smartcontractshacking.com/tools/smart-contract-auditor-roadmap) - Free interactive roadmap for assessing current skills and planning Solidity security study.
+- [Smart Contract Auditor Roadmap](https://smartcontractshacking.com/tools/smart-contract-auditor-roadmap) - Free interactive guide to check your skills and plan what to learn next.
 
 # Web3 Security Tools
 Open the [MindMap](https://xmind.works/share/zfdeD07U)
