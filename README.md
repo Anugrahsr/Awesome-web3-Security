@@ -35,6 +35,8 @@ Check the [Quillhash Web3-Security-Tools](https://github.com/Quillhash/Web3-Secu
 Check Remix Ethereum project here: https://remix-project.org/
 (The Remix Project is a rich toolset which can be used for the entire journey of contract development by users of any knowledge level, and as a learning lab for teaching and experimenting with Ethereum.)
 
+- [ton-omniston-ai-guard](https://github.com/xgbtxy/ton-omniston-ai-guard) - Pre-signature STON.fi Omniston RFQ risk guard, TON Jetton auditor, and zero-dependency MCP server
+
 # Web3 blogs and postmortem reports
 - [Immunefi Medium](https://medium.com/immunefi)
 - [Openzeppelin Blogs](https://blog.openzeppelin.com/security-audits/)
