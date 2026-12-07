@@ -35,6 +35,8 @@ Check the [Quillhash Web3-Security-Tools](https://github.com/Quillhash/Web3-Secu
 Check Remix Ethereum project here: https://remix-project.org/
 (The Remix Project is a rich toolset which can be used for the entire journey of contract development by users of any knowledge level, and as a learning lab for teaching and experimenting with Ethereum.)
 
+- [Web3Guard Pro](https://guard.dovafy.com) - Unified deterministic multi-chain Web3 security API, MCP server (npx -y web3guard-mcp), and [free zero-RPC phishing URL checker](https://guard.dovafy.com/url-checker) covering Base, BSC, Arbitrum, Solana Token-2022, Ethereum, Optimism, and Polygon.
+
 # Web3 blogs and postmortem reports
 - [Immunefi Medium](https://medium.com/immunefi)
 - [Openzeppelin Blogs](https://blog.openzeppelin.com/security-audits/)
