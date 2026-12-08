@@ -35,6 +35,8 @@ Check the [Quillhash Web3-Security-Tools](https://github.com/Quillhash/Web3-Secu
 Check Remix Ethereum project here: https://remix-project.org/
 (The Remix Project is a rich toolset which can be used for the entire journey of contract development by users of any knowledge level, and as a learning lab for teaching and experimenting with Ethereum.)
 
+- [Scavenger Security Labs](https://api.leanupjs.org) - Hosted remote MCP server and x402 v2 Base USDC pay-per-call security audit API for EVM bytecode/EIP-3009 hook checks and Solana SPL rug-pull risk analysis ([MCP](https://api.leanupjs.org/mcp) | [Docs](https://api.leanupjs.org/docs)).
+
 # Web3 blogs and postmortem reports
 - [Immunefi Medium](https://medium.com/immunefi)
 - [Openzeppelin Blogs](https://blog.openzeppelin.com/security-audits/)
