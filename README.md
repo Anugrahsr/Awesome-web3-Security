@@ -58,6 +58,8 @@ Check Remix Ethereum project here: https://remix-project.org/
 - [Hats Finance](https://hats.finance/)
 
 
+- [BaseShield](https://manidots.github.io/baseshield/) - Free, 100% client-side Base L2 wallet & ERC-20 unlimited token approval security scanner with 1-click revoke.
+
 # Web3 Security Newsletter
 - [Blockchain Threat Intelligence](https://newsletter.blockthreat.io/)
 - [REKT](https://rekt.news/)
