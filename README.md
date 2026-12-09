@@ -112,6 +112,7 @@ Check Remix Ethereum project here: https://remix-project.org/
 - [Certified Blockchain Practitioner (CBP)](https://secops.group/certified-blockchain-practitioner) 
 Use the coupon code **100-OFF** to get 100% discount
 - [Certified Blockchain Security Professional (CBSP)](https://blockchaintrainingalliance.com/products/cbsp))
+- [FORED.ID Audit & x402 Security API](https://x402.fored.id) - Pay-per-call Base USDC (HTTP 402 / x402) security & Solidity/TLS/API audit endpoints with instant web scanner at [fored.id/audit](https://fored.id/audit).
 
 // To be updated!
 // RoadMap to be added
