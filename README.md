@@ -32,6 +32,8 @@ Open the [MindMap](https://xmind.works/share/zfdeD07U)
 ![](https://user-images.githubusercontent.com/44763564/207535347-6c3e3a67-486c-489c-8363-87146083ca59.png)
 Check the [Quillhash Web3-Security-Tools](https://github.com/Quillhash/Web3-Security-Tools) Repo for more details
 
+- [IMBA Wallet KYT & Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed Streamable HTTP MCP server (`https://imbawallet.com/mcp/docs` keyless + Ed25519 `/mcp/spend`) and OpenAPI 3.0.3 API providing programmatic KYT crypto address risk screening (`tron_usdt`, `eth`, `btc`) and structurally spend-only prepaid utility with zero crypto-withdrawal endpoints.
+
 Check Remix Ethereum project here: https://remix-project.org/
 (The Remix Project is a rich toolset which can be used for the entire journey of contract development by users of any knowledge level, and as a learning lab for teaching and experimenting with Ethereum.)
 
