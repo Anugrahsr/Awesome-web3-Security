@@ -34,6 +34,7 @@ Check the [Quillhash Web3-Security-Tools](https://github.com/Quillhash/Web3-Secu
 
 Check Remix Ethereum project here: https://remix-project.org/
 (The Remix Project is a rich toolset which can be used for the entire journey of contract development by users of any knowledge level, and as a learning lab for teaching and experimenting with Ethereum.)
+- [x402.fored.id](https://x402.fored.id/mcp) - 330+ Base+Polygon USDC x402 paid security, TLS/DNS/Web3 audit APIs and 655+ remote MCP tools ([x402 manifest](https://x402.fored.id/.well-known/x402)).
 
 # Web3 blogs and postmortem reports
 - [Immunefi Medium](https://medium.com/immunefi)
