@@ -35,6 +35,8 @@ Check the [Quillhash Web3-Security-Tools](https://github.com/Quillhash/Web3-Secu
 Check Remix Ethereum project here: https://remix-project.org/
 (The Remix Project is a rich toolset which can be used for the entire journey of contract development by users of any knowledge level, and as a learning lab for teaching and experimenting with Ethereum.)
 
+- [ORI Sovereign Guardian](https://github.com/chanathepb-netizen/ori-sovereign-portal) ([Live Demo](https://ori-sovereign-portal.chanathep-b.workers.dev/audit)) — Open-source (MIT) Web3 & AI Agent security suite: zero-gas Ethereum L1 Safe `DELEGATECALL` & unlimited-approval pre-sign checker, 24/7 EIP-1967 proxy watchdog, zero-slashing Ethical L1 Validator Shield, Bittensor (Subtensor EVM 964) anti-weight-manipulation guardrail, and MCP tool-poisoning auditor with NIST ML-DSA-65 receipts.
+
 # Web3 blogs and postmortem reports
 - [Immunefi Medium](https://medium.com/immunefi)
 - [Openzeppelin Blogs](https://blog.openzeppelin.com/security-audits/)
