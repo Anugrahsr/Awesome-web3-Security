@@ -35,6 +35,10 @@ Check the [Quillhash Web3-Security-Tools](https://github.com/Quillhash/Web3-Secu
 Check Remix Ethereum project here: https://remix-project.org/
 (The Remix Project is a rich toolset which can be used for the entire journey of contract development by users of any knowledge level, and as a learning lab for teaching and experimenting with Ethereum.)
 
+
+
+- [U10 Aegis Solana Shield](https://pachecoluciano964-lab.github.io/u10-solana-shield/) - Free, non-custodial <1s Solana & Pump.fun token risk scanner (bot-holder %, wash-trading detection, top-10 concentration, RugCheck & live JSON/RSS toxic-pool feed; also available as a zero-spam Telegram inline bot @u10_shield_bot).
+
 # Web3 blogs and postmortem reports
 - [Immunefi Medium](https://medium.com/immunefi)
 - [Openzeppelin Blogs](https://blog.openzeppelin.com/security-audits/)
