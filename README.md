@@ -66,6 +66,7 @@ Check Remix Ethereum project here: https://remix-project.org/
 
 # Complete Collection of Hacks, Trends, Resources
 - [awesome-x402](https://github.com/xpaysh/awesome-x402) - Curated list of x402 HTTP 402 payment protocol resources, covering replay prevention, key management, and secure machine-to-machine payment flows on EVM chains
+- [nyxsynth-pqc-x402-bench](https://github.com/NyxSynth/nyxsynth-pqc-x402-bench) - Zero-dependency Go 1.27 verification and benchmark harness for NIST FIPS 203/204 (ML-KEM-768, ML-DSA-65) post-quantum signatures and HTTP 402 scoped AI agent mandates (MIT)
 - [Web3sec.news](https://web3sec.news)
 
 
