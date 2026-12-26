@@ -28,6 +28,7 @@ Open the [MindMap](https://coggle.it/diagram/YqLzaiSABzXD4UnZ/t/smart-contract-a
 ![](/image/Smart_Contract_Auditor.png)
 
 # Web3 Security Tools
+- [TxGuard](https://github.com/idioma/txguard) - Pre-sign EVM (10 chains) & Solana transaction simulation, token honeypot, and EIP-712/ERC-4337/EIP-7702 security firewall for AI agent wallets
 Open the [MindMap](https://xmind.works/share/zfdeD07U)
 ![](https://user-images.githubusercontent.com/44763564/207535347-6c3e3a67-486c-489c-8363-87146083ca59.png)
 Check the [Quillhash Web3-Security-Tools](https://github.com/Quillhash/Web3-Security-Tools) Repo for more details
