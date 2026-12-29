@@ -107,6 +107,7 @@ Check Remix Ethereum project here: https://remix-project.org/
 - [Tech-Audit](https://github.com/Tech-Audit/Smart-Contract-Audits)
 - [Sifchain](https://drive.google.com/drive/folders/1kkjdpNuRmTjaiIKA6CQISavCvj4Awpbc)
 - [Complete List of Security Audit Reports](https://github.com/0xNazgul/Blockchain-Security-Audit-List)
+- [Hackerbane Public Audit Reports](https://hackerbane.com/reports)
 
 # Smart Contract Security Certifications
 - [Certified Blockchain Practitioner (CBP)](https://secops.group/certified-blockchain-practitioner) 
