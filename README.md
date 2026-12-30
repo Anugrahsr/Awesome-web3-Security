@@ -89,6 +89,7 @@ Check Remix Ethereum project here: https://remix-project.org/
 - https://solidity-by-example.org/
 - https://www.web3.university/
 - https://www.useweb3.xyz/
+- https://kovexi.xyz/ (Free open-source Solidity 0.8.28 & EVM security academy with interactive reentrancy/proxy labs and protocol X-Rays — https://github.com/markeyev/kovexi)
 
 # Smart Contract Security Audit Reports
 - [Chainsulting](https://github.com/chainsulting/Smart-Contract-Security-Audits)
